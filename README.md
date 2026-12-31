@@ -1,0 +1,1 @@
+Queries an SQLite database of proxy node battery cycle logs, ignores hash-prefixed comment entries, and draws a minimal ASCII bar chart to stdout.
