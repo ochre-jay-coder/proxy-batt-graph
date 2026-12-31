@@ -1,0 +1,9 @@
+.idea/
+*.swo
+.env.*.local
+tmp/
+.direnv/
+dist/
+*.tmp
+*.log
+.DS_Store
